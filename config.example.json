@@ -1,0 +1,32 @@
+{
+  "account": {
+    "domain": "icloud.com.cn",
+    "dsid": "替换为你的 DSID",
+    "cookies": {
+      "X-APPLE-WEBAUTH-TOKEN": "替换为登录后抓取的 token",
+      "myacinfo": "替换为浏览器中的 myacinfo Cookie 值"
+    }
+  },
+  "webdav": {
+    "shard": null,
+    "root_path": "/替换为你的DSID/Principal",
+    "candidates": [
+      "/{dsid}/principal/",
+      "/{dsid}/",
+      "/"
+    ]
+  },
+  "local": {
+    "target_dir": "/sdcard/Download/iCloudDrive",
+    "state_db": "/sdcard/Download/iCloudDrive/.icloud_sync_state.sqlite3"
+  },
+  "behavior": {
+    "request_interval": 0.3,
+    "timeout": 60,
+    "max_retries": 5,
+    "max_daily_requests": 5000,
+    "max_depth": 20,
+    "verify_content_length": true,
+    "restore_mtime": true
+  }
+}
